@@ -3,7 +3,7 @@
 
 ### 接口文档：
 
-## **`注册`**
+## **`出入登记`**
 ##### **接口调用请求说明**
 >HTTP请求方式：post
 >请求数据格式：Content Type:application/json
